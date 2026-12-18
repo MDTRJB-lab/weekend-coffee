@@ -1,6 +1,28 @@
 // Weekly cards. Add a new object at the top each week; the first one is "this week".
 window.CARDS = [
   {
+    id: 'card-02-breakfast',
+    no: '02',
+    date: 'Fri 18 Dec',
+    brewer: 'Chemex',
+    title: 'Breakfast Chemex, Mumtd Colombia',
+    source: 'Breakfast pairing with eggs, toast, cheese and butter',
+    question: 'Does the caramel sweetness carry through next to butter and cheese?',
+    look: ['caramel', 'brown sugar', 'blackberry', 'rich body'],
+    stats: { dose: '32g', water: '500g', temp: '93°C', grind: '~7', time: '4:00–4:45', cup: '~430' },
+    note: '<b>Prep:</b> rinse the filter with hot water and pour the rinse water away. <b>Water in</b> 500 g → <b>in the cup</b> about 430 mL. Ratio 1:15.6.',
+    stepsTitle: 'Brew steps',
+    steps: [
+      { at: 0, end: 45, t: '0:00', title: 'Bloom', text: 'Bloom to 70 g and swirl', w: '70 g' },
+      { at: 45, end: 90, t: '0:45', title: 'Pour to 250 g', text: 'Pour slowly in circles', w: '→ 250 g' },
+      { at: 90, end: 135, t: '1:30', title: 'Pour to 400 g', text: 'Pour slowly in circles', w: '→ 400 g' },
+      { at: 135, end: 240, t: '2:15', title: 'Pour to 500 g', text: 'Final pour, then let it draw down', w: '→ 500 g' },
+      { at: 240, end: 285, t: '4:00', title: 'Drawdown done', text: 'Drawdown done by 4:00–4:45. Lift the filter.', w: '', stop: true }
+    ],
+    finish: 'Swirl, pour and taste with breakfast',
+    fixes: [['Bitter or drying?', 'One step coarser: Ode 8'], ['Thin or sour?', 'One step finer: Ode 6']]
+  },
+  {
     id: 'card-01',
     no: '01',
     date: 'Fri 18 Dec',
