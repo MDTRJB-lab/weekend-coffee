@@ -1,6 +1,28 @@
 // Weekly cards. Add a new object at the top each week; the first one is "this week".
 window.CARDS = [
   {
+    id: 'card-02',
+    no: '02',
+    date: 'Sat 19 Dec',
+    brewer: 'Chemex + V60',
+    title: 'Chemex vs V60, Same Bean',
+    source: 'After Lance Hedrick\'s "Two and Through" V60 · half batch on each brewer',
+    question: 'Same bean, same recipe: which brewer gives you more sweetness and clearer notes?',
+    look: ['V60: brighter, clearer', 'Chemex: cleaner, rounder', 'honey sweetness', 'soft acidity'],
+    stats: { dose: '2×16.5g', water: '2×250g', temp: '87°C', grind: '4.5 / 6.5', time: 'V60 ~2:00 · Chemex ~3:00', cup: '~430' },
+    note: '<b>Prep:</b> rinse both filters hot. Grind 16.5 g at Ode 4.5 for the V60 and 16.5 g at Ode 6.5 for the Chemex. Brew the V60 first, then the Chemex with the same steps. <b>Water in</b> 2 × 250 g → <b>in the cups</b> about 430 mL (~215 each). Ratio 1:15.',
+    stepsTitle: 'Pour steps · same on both brewers',
+    steps: [
+      { at: 0, end: 20, t: '0:00', title: 'Gentle spirals', text: 'Pour gently in spirals, wet all the grounds', w: '→ 50 g' },
+      { at: 20, end: 40, t: '0:20', title: 'Gentle spirals', text: 'Pour gently in spirals', w: '→ 85 g' },
+      { at: 40, end: 60, t: '0:40', title: 'Gentle spirals', text: 'Pour gently in spirals', w: '→ 115 g' },
+      { at: 60, end: 120, t: '1:00', title: 'Fast centre pour', text: 'Pour fast into the centre. No swirl.', w: '→ 250 g' },
+      { at: 120, end: 180, t: '~2:00', title: 'Drawdown', text: 'V60 done ~1:45–2:10 · Chemex ~2:45–3:15', w: '250 g', stop: true }
+    ],
+    finish: 'Now brew the second one, then taste both side by side',
+    fixes: [['Both thin or sour?', 'One step finer on both'], ['Both bitter or dry?', 'One step coarser on both, or 85°C']]
+  },
+  {
     id: 'card-02-breakfast',
     no: '02',
     date: 'Fri 18 Dec',
